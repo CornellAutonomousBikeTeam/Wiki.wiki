@@ -19,7 +19,7 @@ our past semesterly papers can be found on our website [here](https://bike.engin
 
 # Software Help
 
-[Git and GitHub for Beginners](pages/gitTutorial.md)
+[Git and GitHub for Beginners](pages/Git-Tutorial.md)
 
 [Issues for the Vision Subteam](pages/visionIssues.md)
 
