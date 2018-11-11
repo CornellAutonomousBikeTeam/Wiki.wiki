@@ -1,5 +1,3 @@
-# Testing
-
 A comprehensive guide to running and understanding tests on the bike/buck, and interacting with ROS and the Raspberry Pi / Tx1.
 
 ##  Running a test on the bike
